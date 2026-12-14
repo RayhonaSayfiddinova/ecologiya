@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EcoLoop: Kichik amallar. Cheksiz taʼsir.</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta property="og:title" content="EcoLoop: Kichik amallar. Cheksiz taʼsir.">
+<meta property="og:image" content="assets/images/hero-globe.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="lg" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#052E22" stroke="#10B981" stroke-width="1.5"/><path d="M20 8a12 12 0 0 1 11.5 8.6M20 32a12 12 0 0 1-11.5-8.6" fill="none" stroke="#10B981" stroke-width="2.6" stroke-linecap="round"/><path d="m33 11 -1 6.5 -6 -2.2zM7 29l1-6.5 6 2.2z" fill="#10B981"/><path d="M20 27c-5-1-7-5-6-10 5 0 8 3 6 10z" fill="#6EE7B7"/><path d="M20 27c0-4 1.5-7 4-9" stroke="#052E22" stroke-width="1.2" fill="none"/><circle cx="25" cy="17" r="1.6" fill="#D1FAE5"/></symbol></svg>
+<div id="load"><div style="text-align:center"><span class="lg"><svg><use href="#lg"/></svg>EcoLoop</span><i><b></b></i></div></div>
+<div id="intro"><canvas id="cv"></canvas><div class="c">
+<span class="lg"><svg><use href="#lg"/></svg>EcoLoop</span>
+<h1>Kichik amallar.<br>Cheksiz taʼsir.</h1>
+<p style="color:rgba(255,255,255,.8);max-width:30em;margin:0 auto 28px">Barqaror hayotni oddiy, oʻlchanadigan va mukofotlanadigan qiladigan texnologiya.</p>
+<div class="row" style="justify-content:center"><button class="btn" id="enter">EcoLoopʼni kashf eting</button><button class="btn g" id="enterPm">Taqdimotni boshlash</button></div></div>
+<div class="by">Muallif: Sayfiddinova Umidabonu</div></div>
+<div class="dot" id="dot"></div><div class="ring" id="ring"></div><div id="cur"></div><div id="toast" role="status"></div>
+
+<header id="nav"><div class="w"><a href="#top" class="lg" style="font-size:1.2rem"><svg style="width:30px;height:30px"><use href="#lg"/></svg>EcoLoop</a>
+<nav id="menu" aria-label="Asosiy"><a href="#problem">Muammo</a><a href="#solution">Yechim</a><a href="#how">Jarayon</a><a href="#demo">Demo</a><a href="#dash">Panel</a><a href="#comm">Hamjamiyat</a><a href="#biz">Biznes</a><a href="#road">Xarita</a><a href="#" id="pmBtn" style="color:var(--em)">▶ Taqdimot</a></nav>
+<button id="bg" aria-label="Menyu">☰</button></div></header>
+
+<main id="app">
+<section class="sec dk hero" id="top"><div class="w">
+<div class="rv"><span class="pill">Startap prototipi</span><h1 style="margin-top:16px">Sayyoramiz kelajagi biz bilan boshlanadi.</h1>
+<p class="mut">Kundalik ekologik amallarni aqlli texnologiya yordamida oʻlchanadigan taʼsirga aylantiramiz.</p>
+<div class="row"><a class="btn" href="#solution">Platformani koʻrish</a><a class="btn g" href="#problem">Missiyamiz</a></div></div>
+<div class="col rv"><div class="img" role="img" aria-label="Robot qoʻli va inson qoʻli Yer sharini ushlab turibdi"></div><div class="glass f1">+12 EcoPoints</div><div class="glass f2">♻ Plastik · aniqlandi (demo)</div><div class="orb" role="img" aria-label="Texnologik Yer shari"></div></div>
+</div></section>
+
+<section class="sec dk prob" id="problem"><div class="w">
+<span class="tag">01 · Muammo</span><h2 class="rv">Chiqindi muammosi koʻzga koʻrinmas boshlanadi.</h2>
+<p class="mut rv" style="max-width:38em;margin-top:14px">Muammo bir paytda bir nechta joyda koʻrinadi. Kartani bosing, tushuntirishni oching. <span class="pill">Raqamlar — namunaviy prototip koʻrsatkichlari</span></p>
+<div class="g4" id="probs"></div></div></section>
+
+<section class="sec" id="solution"><div class="w sol">
+<div class="img rv" role="img" aria-label="Texnologiya bilan uygʻongan nihol"></div>
+<div><span class="tag">02 · Yechim</span><h2 class="rv">Bitta ekotizim, toʻrt vosita.</h2>
+<p class="mut rv" style="margin-top:12px">EcoLoop shaxslar, qayta ishlash kompaniyalari va hamjamiyatlarni birlashtiradi.</p>
+<div class="sg" id="feats"></div></div></div></section>
+
+<section class="sec bg2" id="how"><div class="w"><span class="tag">03 · Qanday ishlaydi</span><h2 class="rv">Chiqindidan mukofotgacha toʻrt qadam.</h2>
+<div class="st rv" id="steps"></div></div></section>
+
+<section class="sec dk" id="demo" style="background:var(--deep)"><div class="w"><span class="tag">04 · Jonli demo</span><h2 class="rv">Mahsulotni oʻzingiz sinab koʻring.</h2>
+<p class="mut" style="margin-top:12px"><span class="pill">DEMO SIMULATSIYA</span> Haqiqiy sunʼiy intellekt modeli ulanmagan: natija rasm nomi va hajmidan hisoblanadi.</p>
+<div class="demo">
+<div><label class="dz" id="dz"><input type="file" accept="image/*" id="file"><span id="dzt"><b style="font-size:1.2rem">Chiqindi rasmini yuklang</b><br><small class="mut">yoki quyidagi namunadan tanlang</small></span></label>
+<div class="sm" id="smp"></div></div>
+<div class="card rs" id="res"><div class="empty">Natija shu yerda chiqadi</div></div></div></div></section>
+
+<section class="sec" id="dash"><div class="w"><span class="tag">05 · Taʼsir paneli</span><h2 class="rv">Hissangiz raqamlarda va koʻzga koʻrinadigan shaklda.</h2>
+<p class="mut" style="margin-top:12px"><span class="pill">Demo maʼlumotlar</span> Demodagi topshirishlar shu yerga qoʻshiladi.</p>
+<div class="dg"><div class="card kp"><b id="k1">0</b>kg qayta ishlangan chiqindi</div><div class="card kp"><b id="k2">0</b>EcoPoints</div><div class="card kp"><b id="k3">0</b>ekologik faoliyat</div><div class="card kp"><b id="k4">0</b>hamjamiyat ishtirokchisi</div></div>
+<div class="dg2"><div class="card"><h3 style="font-size:1.1rem;margin-bottom:6px">Toifalar boʻyicha (kg)</h3><div class="bars" id="bars"></div></div>
+<div class="card"><h3 style="font-size:1.1rem;margin-bottom:12px">Shaxsiy oʻsish daraxti</h3><div class="tree" role="img" aria-label="Ballar oshgani sayin ochiladigan daraxt rasmi"><i id="tr"></i></div><p class="mut" style="font-size:.85rem;margin:10px 0 0" id="trt"></p></div></div></div></section>
+
+<section class="sec bg2" id="comm"><div class="w"><span class="tag">06 · Hamjamiyat</span><h2 class="rv">Yolgʻiz emas, birgalikda.</h2>
+<div class="cm"><div class="card"><h3 style="font-size:1.2rem">Reyting <span class="pill">namunaviy foydalanuvchilar</span></h3><ul class="lb" id="lb"></ul></div>
+<div><div class="card"><h3 style="font-size:1.2rem;margin-bottom:16px">Ekologik challenjlar <span class="pill">demo</span></h3><div id="chs"></div></div>
+<div class="card" style="margin-top:16px"><h3 style="font-size:1.1rem">Yutuqlar</h3><div class="bd" id="bd"></div></div></div></div></div></section>
+
+<section class="sec" id="biz"><div class="w"><span class="tag">07 · Biznes model</span><h2 class="rv">Barqaror daromad modeli.</h2>
+<div class="fl"><span>Foydalanuvchilar</span><em>→</em><span class="m">EcoLoop platformasi</span><em>→</em><span>Hamkorlar va tashkilotlar</span></div>
+<div class="bz" id="bz"></div></div></section>
+
+<section class="sec dk road" id="road"><div style="width:100%"><div class="w"><span class="tag">08 · Kelajak</span><h2 class="rv">Yoʻl xaritasi.</h2></div><div class="rm" id="rm"></div></div></section>
+
+<section class="sec dk cta" id="join"><div class="w"><h2 class="rv">Barqarorlikni odatga aylantiraylik.</h2><div class="row" style="justify-content:center"><button class="btn" data-m="EcoLoopʼga qoʻshiling">EcoLoopʼga qoʻshilish</button><button class="btn g" data-m="Hamkor boʻling">Hamkor boʻlish</button></div></div></section>
+</main>
+
+<footer><div class="w"><div><span class="lg" style="color:#fff"><svg><use href="#lg"/></svg>EcoLoop</span><p>Missiya: barqaror hayotni texnologiya orqali oddiy, oʻlchanadigan, mukofotlanadigan va mazmunli qilish.</p></div>
+<div><h4>Sahifalar</h4><a href="#problem">Muammo</a><a href="#solution">Yechim</a><a href="#demo">Demo</a><a href="#road">Yoʻl xaritasi</a></div>
+<div><h4>Aloqa (namuna)</h4><span>info@ecoloop.example</span><br><span>+998 00 000 00 00</span><br><span>Toshkent, Oʻzbekiston</span></div>
+<div><h4>Ijtimoiy tarmoqlar</h4><button data-t>Telegram (tez orada)</button><button data-t>Instagram (tez orada)</button><button data-t>LinkedIn (tez orada)</button></div>
+<div class="cp">© 2026 EcoLoop · Muallif: Sayfiddinova Umidabonu · Taqdimot uchun prototip</div></div></footer>
+
+<div id="pm" role="toolbar" aria-label="Taqdimot boshqaruvi"><button id="pp" aria-label="Oldingi">‹</button><span id="pt"></span><button id="pn" aria-label="Keyingi">›</button><button id="pf" aria-label="Toʻliq ekran">⛶</button><button class="x" id="px">Chiqish</button></div>
+<dialog id="dlg"><h3 id="dh"></h3><p class="mut" style="margin:8px 0 0">Emailingizni qoldiring (demo: maʼlumot hech qayerga yuborilmaydi).</p><form id="df"><input type="email" id="de" required placeholder="siz@example.com" aria-label="Email"><div class="row"><button class="btn" type="submit">Yuborish</button><button class="btn g" type="button" id="dc" style="color:var(--tx)">Yopish</button></div></form></dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>
